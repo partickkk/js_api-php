@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Pinoy Snack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1> Welcome to Classic Pinoy Snack! </h1>
+
+    <p id="snackDescription">These fun and flavorful Filipino snacks—Mikmik (powder), Pompom Snack, and E-Aji—are beloved treats that are surprisingly hard to find in stores today. Mikmik offers the nostalgic joy of colorful, sweet powder candy, Pompom Snack delivers a light, crunchy corn experience, and E-Aji brings a savory, addictive bite that keeps you coming back. By bringing these classics back to the market, we’re giving everyone a chance to enjoy these iconic flavors once again.</p>
+    <div class="container">
+
+
+    <form onsubmit="purchaseItem(event)">
+
+        <input type="hidden" name="snackName" value="Mikmik">
+        <input type="hidden" name="snackPrice" value="5">
+
+        <img id="image1" src="images/Mikmik.jpeg"> <br>
+
+        <p>Mikmik</p>
+        <h4>₱5</h4>
+
+        <label for="cashAmount1">Cash:</label><br>
+        <input id="cashAmount1" name="cashAmount" type="number" placeholder="Input money" required/> <br><br> 
+
+        <label for="itemQuantity1">Quantity:</label> <br>
+        <input id="itemQuantity1" name="itemQuantity" type="number" placeholder="Quantity" min="1" max="50" required /><br><br>
+
+        <button type="submit">Buy</button>
+            
+    </form>
+
+    <form onsubmit="purchaseItem(event)">
+
+        <input type="hidden" name="snackName" value="E-aji">
+        <input type="hidden" name="snackPrice" value="20">
+
+        <img id="image1" src="images/E-aji.jpeg"> <br>
+
+        <p>E-aji</p>
+        <h4>₱20</h4>
+
+        <label for="cashAmount2">Cash:</label><br>
+        <input id="cashAmount2" name="cashAmount" type="number" placeholder="Input money" required/> <br><br> 
+
+        <label for="itemQuantity2">Quantity:</label> <br>
+        <input id="itemQuantity2" name="itemQuantity" type="number" placeholder="Quantity" min="1" max="50" required /><br><br>
+
+        <button type="submit">Buy</button>
+            
+    </form>
+
+    <form onsubmit="purchaseItem(event)">
+
+        <input type="hidden" name="snackName" value="Pompoms">
+        <input type="hidden" name="snackPrice" value="10">
+
+        <img id="image1" src="images/pompoms.jpeg"> <br>
+        <p>Pompoms</p>
+        <h4>₱5</h4>
+
+        <label for="cashAmount3">Cash:</label><br>
+        <input id="cashAmount3" name="cashAmount" type="number" placeholder="Input money" required/> <br><br> 
+
+        <label for="itemQuantity3">Quantity:</label> <br>
+        <input id="itemQuantity3" name="itemQuantity" type="number" placeholder="Quantity" min="1" max="50" required /><br><br>
+
+        <button type="submit">Buy</button>
+            
+    </form>
+    </div>
+
+    <script src="scripts/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>
